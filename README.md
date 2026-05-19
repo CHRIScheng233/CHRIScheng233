@@ -1,45 +1,69 @@
 <div align="center">
-  
-# 👋 Hey, I'm Chris
+  <br/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0d1117,50:1a1b2e,100:58a6ff&section=header&textBg=false" width="100%" />
+  <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=500&lines=Developer+%26+Learner;Python+%7C+React+%7C+Electron;Always+Building+%26+Breaking+Things" alt="Typing SVG" />
-
+  <p align="center">
+    <a href="https://git.io/typing-svg">
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&repeat=true&width=600&height=70&lines=%2F%2F+chris.run();+%2F%2F+always+building;%3E+cd+%2Fdev%2Frandom;%3E+make+it+work" alt="terminal svg" />
+    </a>
+  </p>
 </div>
 
----
+<br/>
 
-## 🛠️ Tech Stack
+```terminal
+> whoami
+chris
+
+> pwd
+/home/chris
+
+> cat /etc/os-release
+NAME="Developer"
+ID=python-react-electron
+VERSION="24/7 learning"
+
+> uptime
+just getting started
+
+> uname -a
+Linux chris-box 6.6.x86_64 GNU/Linux
+```
+
+<br/>
 
 <div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![ECharts](https://img.shields.io/badge/ECharts-AA344D?style=for-the-badge&logo=apacheecharts&logoColor=white)
-
+  <img src="https://skillicons.dev/icons?i=python,react,electron,mysql,js,ts,nodejs,git,linux,vscode" height="40" alt="skill icons" />
 </div>
 
----
+<br/>
+<br/>
 
-## 📊 GitHub Stats
+## 📈 pulse
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=CHRIScheng233&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=58A6FF&text_color=c9d1d9" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CHRIScheng233&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58A6FF&text_color=c9d1d9" />
+</p>
+
+<br/>
+
+## 🎯 now
+
+```
+📌  building:  something useful
+🌱  deep dive:  making it work, then making it right
+🎮  unwind:    terraria / the witcher 3
+🎵  playlist:  rock & roll never dies
+```
+
+<br/>
 
 <div align="center">
-  
-![Chris's GitHub stats](https://github-readme-stats.vercel.app/api?username=CHRIScheng233&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117)
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:58a6ff,50:1a1b2e,100:0d1117&section=footer" width="100%" />
 </div>
 
-<div align="center">
-  
-[![GitHub Streak](https://streak-stats.demolab.com/?user=CHRIScheng233&theme=radical&hide_border=true&background=0d1117)](https://git.io/streak-stats)
-
-</div>
-
----
-
-<div align="center">
-  
-<img src="https://komarev.com/ghpvc/?username=CHRIScheng233&color=58A6FF&style=flat-square&label=👀+Visitors" alt="visitors" />
-
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=CHRIScheng233&color=58A6FF&style=flat-square&label=visitors" alt="visitors" />
+</p>
