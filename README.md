@@ -1,35 +1,14 @@
 <div align="center">
   
-# 👋 你好，我是程翔宇 | Chris Cheng
+# 👋 Hey, I'm Chris
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=500&lines=Data+Science+%26+Engineering;Python+%7C+React+%7C+Electron;Always+Building+%26+Learning" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=500&lines=Developer+%26+Learner;Python+%7C+React+%7C+Electron;Always+Building+%26+Breaking+Things" alt="Typing SVG" />
 
 </div>
 
 ---
 
-## 🧑‍💻 关于我
-
-```yaml
-🏫 学校: 南京师范大学中北学院 · 数据科学与大数据技术
-📍 地标: 江苏苏州 → 镇江丹阳
-🛠️ 技术栈: Python / React / Electron / MySQL / ECharts
-
-📌 兴趣方向:
-  - AI 工具 & 自动化
-  - 跨平台桌面应用
-  - 数据分析与可视化
-  - 高度可定制化的效率工具
-
-🕹️ 闲时: 
-  - 硬核游戏（泰拉瑞亚 / 巫师3 / CYANBRAIN）
-  - AI 图像上色 & Prompt Engineering
-  - 摇滚乐 🎸
-```
-
----
-
-## 🚀 技能树
+## 🛠️ Tech Stack
 
 <div align="center">
 
@@ -43,7 +22,7 @@
 
 ---
 
-## 📊 GitHub 活跃度
+## 📊 GitHub Stats
 
 <div align="center">
   
@@ -59,21 +38,8 @@
 
 ---
 
-## 🎯 当前目标
-
-- [ ] 提升编程与系统设计能力
-- [ ] 完善个人项目 Portfolio
-- [ ] 持续输出 & 开源贡献
-- [ ] 保持对技术的热情与好奇心
-
----
-
 <div align="center">
   
-**✨ "把你变成工具的主人，而不是工具的奴隶。" ✨**
-
-*📫 laomoying233@qq.com*
-
 <img src="https://komarev.com/ghpvc/?username=CHRIScheng233&color=58A6FF&style=flat-square&label=👀+Visitors" alt="visitors" />
 
 </div>
