@@ -55,7 +55,8 @@ Linux chris-box 6.6.x86_64 GNU/Linux
 📌  building:  something useful
 🌱  deep dive:  making it work, then making it right
 🎮  unwind:    terraria / the witcher 3
-🎵  playlist:  rock & roll never dies
+🎵  playlist:  rock & never dies — 我、忘却を恐れるなかれ
+🤖  sidekick:  小祥 (Oblivionis) — AI 管家, powered by OpenClaw
 ```
 
 <br/>
